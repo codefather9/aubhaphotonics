@@ -17,7 +17,7 @@ const Team = () => {
                     <a href="https://www.linkedin.com/in/saumyakanti-khatua-3b0b0212/" target="_blank">
                         <div>
                             <img className="w-3/7 h-[190px] mr-2 mb-2 float-left text-left" src="/Profile-3.jpg" />
-                            <p className="text-justify text-sm"><b>Dr. Saumyakanti Khatua</b>, &nbsp; <br /> <span class="about-profile-text-inner"><i>Mentor &amp; Scientific Advisor</i><br />
+                            <p className="text-justify text-sm"><b>Dr. Saumyakanti Khatua</b>, &nbsp; <br /> <span ><i>Mentor &amp; Scientific Advisor</i><br />
                                 An authority in the field of Spectroscopy, Microscopy, Plasmonic &amp; Quantum Materials.</span> <br></br>
                                 Prof. Khatua is an authority in the field of Spectroscopy & Microscopy. Has extensive body of work on optical characteristics of Plasmonic & Quantum materials during his 2 decades long research career. In the due course he learned the development of various optical microscopes like fluorescence, photothermal, Raman & was involved in development of new techniques to improvise on them. Aubha is a Spin-off of his lab, NanoPlasmonics Research Lab. at IIT Gandhinagar.
                             </p>
@@ -38,7 +38,7 @@ const Team = () => {
                     <a href="#" target="_blank">
                         <div>
                             <img className="w-3/7 h-25 w-25 mr-2 float-left" src="/kaushik.jpg" />
-                            <p className="text-justify text-sm"><b>Mr. Kaushik Joshi</b><br /> <span class="about-profile-text-inner"><i>MBA</i><br />Head, Sales and Marketing</span></p>
+                            <p className="text-justify text-sm"><b>Mr. Kaushik Joshi</b><br /> <span ><i>MBA</i><br />Head, Sales and Marketing</span></p>
                         </div>
                     </a>
                 </div>
@@ -46,7 +46,7 @@ const Team = () => {
                     <a href="https://www.linkedin.com/in/ashish-kar-5b0b0212/" target="_blank">
                         <div>
                             <img className="w-3/7 h-25 w-25 mr-2 float-left" src="/ashish.jpg" />
-                            <p className="text-justify text-sm"><b>Dr. Ashish Kar</b> <br /> <span class="about-profile-text-inner"><i>Scientific Advisor, Microscopy & Spectroscopy</i> <br /> Ex MSCA PostDoc @KU Leuven</span></p>
+                            <p className="text-justify text-sm"><b>Dr. Ashish Kar</b> <br /> <span ><i>Scientific Advisor, Microscopy & Spectroscopy</i> <br /> Ex MSCA PostDoc @KU Leuven</span></p>
                         </div>
                     </a>
                 </div>
@@ -54,7 +54,7 @@ const Team = () => {
                     <a href="https://www.linkedin.com/in/pramitmazumdar/" target="_blank">
                         <div>
                             <img className="w-3/7 h-25 w-25 mr-2 float-left" src="/Profile-4.jpg" />
-                            <p className="text-justify text-sm"><b>Dr. Pramit Mazumdar</b> <br /> <span class="about-profile-text-inner"><i>Scientific Advisor</i><br /> Expert in image processing, AR, VR &amp; digital twin tech.</span></p>
+                            <p className="text-justify text-sm"><b>Dr. Pramit Mazumdar</b> <br /> <span ><i>Scientific Advisor</i><br /> Expert in image processing, AR, VR &amp; digital twin tech.</span></p>
                         </div>
                     </a>
                 </div>
@@ -62,7 +62,7 @@ const Team = () => {
                     <a href="https://www.linkedin.com/in/soumyadip-sett-5b0b0212/" target="_blank">
                         <div>
                             <img className="w-3/7 h-25 w-25 mr-2 float-left" src="/soumyadip-sett.jpg" />
-                            <p className="text-justify text-sm"><b>Dr. Soumyadip Sett</b> <br /> <span class="about-profile-text-inner"><i>Scientific Advisor</i><br /> Expert in Surface Engineering, Fluid Transport &amp; Thermal Management.</span></p>
+                            <p className="text-justify text-sm"><b>Dr. Soumyadip Sett</b> <br /> <span ><i>Scientific Advisor</i><br /> Expert in Surface Engineering, Fluid Transport &amp; Thermal Management.</span></p>
                         </div>
                     </a>
                 </div>
@@ -70,7 +70,7 @@ const Team = () => {
                     <a href="#" target="_blank">
                         <div>
                             <img className="w-3/7 h-25 w-25 mr-2 float-left" src="/anirban.png" />
-                            <p className="text-justify text-sm"><b>Dr. Anirban Mondal</b> <br /> <span class="about-profile-text-inner"><i>Scientific Advisor</i><br /> Computational resources</span></p>
+                            <p className="text-justify text-sm"><b>Dr. Anirban Mondal</b> <br /> <span ><i>Scientific Advisor</i><br /> Computational resources</span></p>
                         </div>
                     </a>
                 </div>
@@ -78,16 +78,16 @@ const Team = () => {
                     <a href="https://www.linkedin.com/in/dr-shubham-sharma-5b0b0212/" target="_blank">
                         <div>
                             <img className="w-3/7 h-25 w-25 mr-2 float-left" src="/shubham.jpg" />
-                            <p className="text-justify text-sm"><b>Dr. Shubham Sharma</b>, <br /> <span class="about-profile-text-inner"><i>Application Scientist</i><br /> Bioengineering</span></p>
+                            <p className="text-justify text-sm"><b>Dr. Shubham Sharma</b>, <br /> <span ><i>Application Scientist</i><br /> Bioengineering</span></p>
                         </div>
                     </a>
                 </div>
-                <div class="col-span-3 grid grid-cols-subgrid gap-4">
+                <div className="col-span-3 grid grid-cols-subgrid gap-4">
                     <div className="col-start-2 text-left bg-gray-800 rounded-lg p-3">
                         <a href="#" target="_blank">
                             <div>
                                 <img className="w-3/7 h-25 w-25 mr-2 float-left" src="/payel.png" />
-                                <p className="text-justify text-sm"><b>Payel Ghosh</b>, <br /> <span class="about-profile-text-inner"><i>Consultant Scientist</i><br /> Optics</span></p>
+                                <p className="text-justify text-sm"><b>Payel Ghosh</b>, <br /> <span ><i>Consultant Scientist</i><br /> Optics</span></p>
                             </div>
                         </a>
                     </div>

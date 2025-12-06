@@ -3,5 +3,17 @@
 #root {
     background-color: black;
     color: white;
-    padding: 10px 150px;
+    padding: 10px 20px;   /* mobile-friendly */
+}
+
+@media (min-width: 768px) {
+    #root {
+        padding: 10px 80px;
+    }
+}
+
+@media (min-width: 1024px) {
+    #root {
+        padding: 10px 150px;
+    }
 }

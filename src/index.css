@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+/* ============================================
+   ROOT STYLES
+   ============================================ */
+#root {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 0.625rem 1rem;
+    min-height: 100vh;
+}
+
+/* Responsive padding for different screen sizes */
+@media (min-width: 640px) {
+    #root {
+        padding: 0.625rem 2rem;
+    }
+}
+
+@media (min-width: 768px) {
+    #root {
+        padding: 0.625rem 3rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    #root {
+        padding: 0.625rem 6rem;
+    }
+}
+
+@media (min-width: 1280px) {
+    #root {
+        padding: 0.625rem 150px;
+    }
+}
